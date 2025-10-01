@@ -6,7 +6,7 @@ import (
 	"log"
 
 	"github.com/redis/go-redis/v9"
-	"github.com/robert-self-secret/go-init-project.git/internal/config"
+	"github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template.git/internal/config"
 )
 
 func GetRedisConnection(cnf *config.Config) *redis.Client {

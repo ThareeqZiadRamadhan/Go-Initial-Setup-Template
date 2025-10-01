@@ -4,7 +4,8 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/robert-self-secret/go-init-project.git/internal/config"
+	"github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template/internal/config"
+
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
 )

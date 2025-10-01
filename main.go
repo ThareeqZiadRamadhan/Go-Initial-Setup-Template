@@ -2,15 +2,18 @@ package main
 
 import (
 	"fmt"
-
-	"github.com/robert-self-secret/go-init-project.git/internal/config"
-	"github.com/robert-self-secret/go-init-project.git/internal/connection"
+	"github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template/internal/config"
+	"github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template/internal/config"
 )
 
 func main() {
+	// Ambil konfigurasi
 	cnf := config.GetConfig()
+
+	// Gunakan konfigurasi untuk membuka koneksi DB dan Redis
 	connection.GetDBOpenConenction(cnf)
 	connection.GetRedisConnection(cnf)
 
+	// Tampilkan pesan
 	fmt.Println("Hello world")
 }
