@@ -5,7 +5,7 @@
 - clone this repository:
 
   ```bash
-  git clone https://github.com/robert-self-secret/go-init-project.git
+  git clone https://github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template.git
   ```
 
 - rename the folder from the git clone result, from `go-init-project` to `[your-project-folder-name]`
@@ -25,9 +25,9 @@
   from:
 
   ```go
-  module github.com/robert-self-secret/go-init-project.git
+  module github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template.git
 
-  go 1.21.1
+  go 1.25.1
   ```
 
   to
@@ -35,25 +35,25 @@
   ```go
   module [your golang project module name]
 
-  go 1.21.1
+  go 1.25.1
   ```
 
 - To check old import path, on Unix-based systems (Linux, macOS), you can use the grep command to find all references to the old module name:
 
   ```bash
-  grep -r "github.com/robert-self-secret/go-init-project.git" .
+  grep -r "github.com/ThareeqZiadRamadhan/Go-Initial-Setup-Template.git" .
   ```
 
 - To automatically replace old import paths with the new module name, you can use the sed command:
 
   ```bash
-  find . -type f -name "*.go" -exec sed -i 's/github.com\/robert-self-secret\/go-init-project.git/[your-project-module]/g' {} +
+  find . -type f -name "*.go" -exec sed -i 's/github.com\/ThareeqZiadRamadhan\/Go-Initial-Setup-Template.git/[your-project-module]/g' {} +
   ```
 
   replace [your-project-module] with your module name, example module name : `github.com/robert-self-secret/go-authentication.git` :
 
   ```bash
-  find . -type f -name "*.go" -exec sed -i 's/github.com\/robert-self-secret\/go-init-project.git/github.com\/robert-self-secret\/go-authentication.git/g' {} +
+  find . -type f -name "*.go" -exec sed -i 's/github.com\/ThareeqZiadRamadhan\/Go-Initial-Setup-Template.git/github.com\/ThareeqZiadRamadhan\/my-awesome-project.git/g' {} +
   ```
 
 - After updating all import paths, run the following command to tidy up the module dependencies:
@@ -61,4 +61,4 @@
   go mod tidy
   ```
 
-## Good luck
+## Good luck and love you
